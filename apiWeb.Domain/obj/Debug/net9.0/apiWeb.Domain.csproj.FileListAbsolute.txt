@@ -1,0 +1,11 @@
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\bin\Debug\net9.0\apiWeb.Domain.deps.json
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\bin\Debug\net9.0\apiWeb.Domain.dll
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\bin\Debug\net9.0\apiWeb.Domain.pdb
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\obj\Debug\net9.0\apiWeb.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\obj\Debug\net9.0\apiWeb.Domain.AssemblyInfoInputs.cache
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\obj\Debug\net9.0\apiWeb.Domain.AssemblyInfo.cs
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\obj\Debug\net9.0\apiWeb.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\obj\Debug\net9.0\apiWeb.Domain.dll
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\obj\Debug\net9.0\refint\apiWeb.Domain.dll
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\obj\Debug\net9.0\apiWeb.Domain.pdb
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Domain\obj\Debug\net9.0\ref\apiWeb.Domain.dll

@@ -1,0 +1,15 @@
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\bin\Debug\net9.0\apiWeb.Application.deps.json
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\bin\Debug\net9.0\apiWeb.Application.dll
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\bin\Debug\net9.0\apiWeb.Application.pdb
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\bin\Debug\net9.0\apiWeb.Domain.dll
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\bin\Debug\net9.0\apiWeb.Domain.pdb
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\apiWeb.Application.csproj.AssemblyReference.cache
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\apiWeb.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\apiWeb.Application.AssemblyInfoInputs.cache
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\apiWeb.Application.AssemblyInfo.cs
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\apiWeb.Application.csproj.CoreCompileInputs.cache
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\apiWeb.A.49EED5F7.Up2Date
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\apiWeb.Application.dll
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\refint\apiWeb.Application.dll
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\apiWeb.Application.pdb
+C:\Users\Jero\Desktop\Nueva carpeta\apiWeb.Application\obj\Debug\net9.0\ref\apiWeb.Application.dll
